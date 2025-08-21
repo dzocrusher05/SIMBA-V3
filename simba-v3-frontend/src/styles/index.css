@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+/* Tokens Tailwind v4 */
+@theme {
+  --color-bone: #f7f4ed;
+  --color-ink: #111827;
+  --color-graphite: #1f2937;
+  --color-muted: #6b7280;
+  --color-border: #e5e7eb;
+  --color-accent: #4b5563;
+
+  --radius-2xl: 1rem;
+  --shadow-soft: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+main {
+  min-height: calc(100vh - 14rem);
+}
+
+/* ---- Flatpickr theming ---- */
+.flatpickr-input {
+  background-color: #fff;
+}
+.flatpickr-calendar {
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-soft);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.flatpickr-day.selected,
+.flatpickr-day.startRange,
+.flatpickr-day.endRange {
+  background: var(--color-ink);
+  color: #fff;
+  border-color: transparent;
+}
+.flatpickr-day.inRange {
+  background: color-mix(in oklab, var(--color-ink) 12%, white);
+}
